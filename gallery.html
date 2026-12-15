@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="main.css">
+
+    <style>
+
+    .gallery {
+        text-align: center;
+        padding: 20px;
+        font-size: 40px;
+        color: black;
+        margin-top: 20px;
+    }
+
+    .navigation ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        list-style: none;
+        padding: 15px;
+        background-color: #2f5a94;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    .navigation a{
+        text-decoration: none;
+        color: black;
+    }
+
+    .navigation a:hover {
+        text-decoration: none;
+        color: white;
+        background-color: #2f5a94;
+        border-radius: 5px;
+        border-width: 2px;
+    }
+
+    .gallery-images {
+        text-align: center;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .gallery-images img  {
+        background: #2f5a94;
+        padding: 20px;
+        border-radius: 8px;
+        width: 800px;
+        transition: all 0.4s ease;
+    }
+
+    .gallery-images img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    }
+
+    .image-caption {
+        text-align: center;
+        padding: 10px;
+        font-size: 30px;
+        color: black;
+        margin-top: 10px;
+    }
+
+     .footer{
+        background: #021a3a;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+        border-radius: 5px;
+    }
+
+    </style>
+</head>
+<body>
+    <h1 class="gallery">Gallery</h1>
+
+<div class="navigation">
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="main.html">About Me</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    </div>
+
+   <h1>Here are some places in China</h1>
+    <div class="gallery-images">
+        <img src="spot1.jfif" alt="Image">
+        <p class="image-caption">Great Wall of China</p>
+    </div>
+    <div class="gallery-images">
+        <img src="spot2.jfif" alt="Image">
+        <p class="image-caption">Forbidden City</p>
+    </div>
+    <div class="gallery-images">
+        <img src="spot3.jfif" alt="Image">
+        <p class="image-caption">Terracotta Army</p>
+    </div>
+    <div class="gallery-images">
+        <img src="spot4.jfif" alt="Image">
+        <p class="image-caption">Li River</p>
+    </div>
+    <div class="gallery-images">
+        <img src="spot5.jfif" alt="Image">
+        <p class="image-caption">Zhangjiajie</p>
+    </div>
+    <div class="gallery-images">
+        <img src="spot6.jfif" alt="Image">
+        <p class="image-caption">The Bund in Shanghai</p>
+    </div>
+
+     <footer class="footer">
+        <p>Dean Andrei M. Ancheta - CS-A</p>
+        <p>Made by Me</p>
+        <p>1st Year University of Cabuyao</p>
+    </footer>
+</body>
+</html>
